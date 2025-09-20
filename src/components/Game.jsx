@@ -18,7 +18,7 @@ export default function Game() {
   }
 
   const moves = history.map((squares, move) => {
-    const description = move > 0 ? "Ir para o movimento " + move : "Ir para o início do jogo";
+    const description = move > 0 ? "Ir para o movimento " + move : "Ir para o início do jogo" ;
     return (
       <div key={move}>
         <button id="movimentos" onClick={() => jumpTo(move)}>{description}</button>
